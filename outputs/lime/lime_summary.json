@@ -1,0 +1,818 @@
+{
+  "class_names": [
+    "MildDemented",
+    "ModerateDemented",
+    "NonDemented",
+    "VeryMildDemented"
+  ],
+  "explanations": [
+    {
+      "sample_index": 0,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/MildDemented/mildDem247.jpg",
+      "true_label": "MildDemented",
+      "true_idx": 0,
+      "predicted_label": "MildDemented",
+      "predicted_idx": 0,
+      "predicted_confidence": 0.999998927116394,
+      "all_class_probs": {
+        "MildDemented": 0.999998927116394,
+        "ModerateDemented": 3.5515486729309487e-07,
+        "NonDemented": 2.194939341393365e-08,
+        "VeryMildDemented": 6.773457243980374e-07
+      },
+      "n_segments": 36,
+      "top_positive_superpixels": [
+        {
+          "segment_id": 0,
+          "weight": 0.16789180937983286
+        },
+        {
+          "segment_id": 14,
+          "weight": 0.1374713927185141
+        },
+        {
+          "segment_id": 2,
+          "weight": 0.13404435391325686
+        },
+        {
+          "segment_id": 10,
+          "weight": 0.07982198590002228
+        },
+        {
+          "segment_id": 5,
+          "weight": 0.07421593894947805
+        },
+        {
+          "segment_id": 25,
+          "weight": 0.06965936937776862
+        },
+        {
+          "segment_id": 1,
+          "weight": 0.06650669263838728
+        },
+        {
+          "segment_id": 12,
+          "weight": 0.06018327326972129
+        },
+        {
+          "segment_id": 11,
+          "weight": 0.05953797052610723
+        },
+        {
+          "segment_id": 23,
+          "weight": 0.05213240388649787
+        }
+      ],
+      "top_negative_superpixels": [
+        {
+          "segment_id": 26,
+          "weight": -0.0809791335014569
+        },
+        {
+          "segment_id": 13,
+          "weight": -0.05825130195835118
+        },
+        {
+          "segment_id": 18,
+          "weight": -0.050968019731823314
+        },
+        {
+          "segment_id": 29,
+          "weight": -0.04067495922500499
+        },
+        {
+          "segment_id": 32,
+          "weight": -0.02040450821955951
+        },
+        {
+          "segment_id": 21,
+          "weight": -0.01408453121441009
+        },
+        {
+          "segment_id": 31,
+          "weight": -0.010458669376852693
+        },
+        {
+          "segment_id": 7,
+          "weight": -0.0012258012025628468
+        },
+        {
+          "segment_id": 34,
+          "weight": 0.0020939278489529134
+        },
+        {
+          "segment_id": 27,
+          "weight": 0.0029681992504469097
+        }
+      ],
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/lime/lime_00_MildDemented__pred_MildDemented.png"
+    },
+    {
+      "sample_index": 1,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/MildDemented/adec8f11-d49d-453e-a46a-3c87f9840028.jpg",
+      "true_label": "MildDemented",
+      "true_idx": 0,
+      "predicted_label": "MildDemented",
+      "predicted_idx": 0,
+      "predicted_confidence": 1.0,
+      "all_class_probs": {
+        "MildDemented": 1.0,
+        "ModerateDemented": 5.4015459639844554e-12,
+        "NonDemented": 1.703309160383526e-09,
+        "VeryMildDemented": 4.8561044074801885e-11
+      },
+      "n_segments": 38,
+      "top_positive_superpixels": [
+        {
+          "segment_id": 20,
+          "weight": 0.04252505674688445
+        },
+        {
+          "segment_id": 31,
+          "weight": 0.0369350903426309
+        },
+        {
+          "segment_id": 32,
+          "weight": 0.03326179556099246
+        },
+        {
+          "segment_id": 30,
+          "weight": 0.03307130539626491
+        },
+        {
+          "segment_id": 12,
+          "weight": 0.025848768784138186
+        },
+        {
+          "segment_id": 16,
+          "weight": 0.025124817078985184
+        },
+        {
+          "segment_id": 22,
+          "weight": 0.024168331338788433
+        },
+        {
+          "segment_id": 27,
+          "weight": 0.02241976954860354
+        },
+        {
+          "segment_id": 11,
+          "weight": 0.020387938847244696
+        },
+        {
+          "segment_id": 4,
+          "weight": 0.012413061441064063
+        }
+      ],
+      "top_negative_superpixels": [
+        {
+          "segment_id": 29,
+          "weight": -0.03741791882146782
+        },
+        {
+          "segment_id": 18,
+          "weight": -0.01692590802179852
+        },
+        {
+          "segment_id": 25,
+          "weight": -0.014133712897500707
+        },
+        {
+          "segment_id": 26,
+          "weight": -0.01257462696749894
+        },
+        {
+          "segment_id": 21,
+          "weight": -0.002859303303087406
+        },
+        {
+          "segment_id": 0,
+          "weight": -0.002837338844233982
+        },
+        {
+          "segment_id": 28,
+          "weight": -0.0001347076569328317
+        },
+        {
+          "segment_id": 10,
+          "weight": 0.0011460986078531967
+        },
+        {
+          "segment_id": 17,
+          "weight": 0.001162817216139895
+        },
+        {
+          "segment_id": 36,
+          "weight": 0.0019401187254820818
+        }
+      ],
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/lime/lime_01_MildDemented__pred_MildDemented.png"
+    },
+    {
+      "sample_index": 2,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/ModerateDemented/d7b6fe64-f0d5-4765-b863-c5b4b2749b21.jpg",
+      "true_label": "ModerateDemented",
+      "true_idx": 1,
+      "predicted_label": "ModerateDemented",
+      "predicted_idx": 1,
+      "predicted_confidence": 0.9999998807907104,
+      "all_class_probs": {
+        "MildDemented": 6.231625349073511e-08,
+        "ModerateDemented": 0.9999998807907104,
+        "NonDemented": 6.511641004181001e-09,
+        "VeryMildDemented": 9.23065859859129e-11
+      },
+      "n_segments": 38,
+      "top_positive_superpixels": [
+        {
+          "segment_id": 28,
+          "weight": 0.006663259539800058
+        },
+        {
+          "segment_id": 19,
+          "weight": 0.006483240884132751
+        },
+        {
+          "segment_id": 20,
+          "weight": 0.005851842731972823
+        },
+        {
+          "segment_id": 11,
+          "weight": 0.005796993074833012
+        },
+        {
+          "segment_id": 31,
+          "weight": 0.005748478153712548
+        },
+        {
+          "segment_id": 8,
+          "weight": 0.005634267451558511
+        },
+        {
+          "segment_id": 14,
+          "weight": 0.005570055098733364
+        },
+        {
+          "segment_id": 23,
+          "weight": 0.005565051721887677
+        },
+        {
+          "segment_id": 2,
+          "weight": 0.005418034870342603
+        },
+        {
+          "segment_id": 4,
+          "weight": 0.0052491908894607585
+        }
+      ],
+      "top_negative_superpixels": [
+        {
+          "segment_id": 33,
+          "weight": 0.0010167385614193061
+        },
+        {
+          "segment_id": 36,
+          "weight": 0.00226435085604614
+        },
+        {
+          "segment_id": 26,
+          "weight": 0.0023156525456263333
+        },
+        {
+          "segment_id": 1,
+          "weight": 0.0023273333160824827
+        },
+        {
+          "segment_id": 24,
+          "weight": 0.002626360093388419
+        },
+        {
+          "segment_id": 3,
+          "weight": 0.0030299328715908923
+        },
+        {
+          "segment_id": 9,
+          "weight": 0.0031122095310449557
+        },
+        {
+          "segment_id": 16,
+          "weight": 0.003290392135480163
+        },
+        {
+          "segment_id": 22,
+          "weight": 0.0033387001946849687
+        },
+        {
+          "segment_id": 17,
+          "weight": 0.003436175846596226
+        }
+      ],
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/lime/lime_02_ModerateDemented__pred_ModerateDemented.png"
+    },
+    {
+      "sample_index": 3,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/ModerateDemented/aug_7787_9f17c017-c89c-4800-a124-14fac8d23cb0.jpg",
+      "true_label": "ModerateDemented",
+      "true_idx": 1,
+      "predicted_label": "ModerateDemented",
+      "predicted_idx": 1,
+      "predicted_confidence": 0.9999967813491821,
+      "all_class_probs": {
+        "MildDemented": 1.6456594664759905e-07,
+        "ModerateDemented": 0.9999967813491821,
+        "NonDemented": 2.5798528895393247e-06,
+        "VeryMildDemented": 5.226125381341262e-07
+      },
+      "n_segments": 35,
+      "top_positive_superpixels": [
+        {
+          "segment_id": 3,
+          "weight": 0.006564178341955597
+        },
+        {
+          "segment_id": 11,
+          "weight": 0.006037391746139657
+        },
+        {
+          "segment_id": 25,
+          "weight": 0.005708123195680098
+        },
+        {
+          "segment_id": 4,
+          "weight": 0.005649359783681445
+        },
+        {
+          "segment_id": 20,
+          "weight": 0.005570419295746253
+        },
+        {
+          "segment_id": 21,
+          "weight": 0.005450261156398086
+        },
+        {
+          "segment_id": 27,
+          "weight": 0.005321391839324365
+        },
+        {
+          "segment_id": 19,
+          "weight": 0.005266184497068282
+        },
+        {
+          "segment_id": 10,
+          "weight": 0.0052195804781940865
+        },
+        {
+          "segment_id": 32,
+          "weight": 0.005217489290473558
+        }
+      ],
+      "top_negative_superpixels": [
+        {
+          "segment_id": 6,
+          "weight": 0.0018476143211800708
+        },
+        {
+          "segment_id": 5,
+          "weight": 0.002096290469466049
+        },
+        {
+          "segment_id": 26,
+          "weight": 0.0022368617003560736
+        },
+        {
+          "segment_id": 15,
+          "weight": 0.0026486028254738003
+        },
+        {
+          "segment_id": 0,
+          "weight": 0.002965055031873869
+        },
+        {
+          "segment_id": 17,
+          "weight": 0.0029924798451018376
+        },
+        {
+          "segment_id": 34,
+          "weight": 0.0033810768397951516
+        },
+        {
+          "segment_id": 14,
+          "weight": 0.0033895976865543935
+        },
+        {
+          "segment_id": 29,
+          "weight": 0.003403102248937388
+        },
+        {
+          "segment_id": 23,
+          "weight": 0.0036801638194106255
+        }
+      ],
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/lime/lime_03_ModerateDemented__pred_ModerateDemented.png"
+    },
+    {
+      "sample_index": 4,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/NonDemented/3bf27a5c-1cc6-4467-a7b7-a2c6963b5b0a.jpg",
+      "true_label": "NonDemented",
+      "true_idx": 2,
+      "predicted_label": "NonDemented",
+      "predicted_idx": 2,
+      "predicted_confidence": 0.9999986886978149,
+      "all_class_probs": {
+        "MildDemented": 3.0442933507401904e-07,
+        "ModerateDemented": 7.079891872763255e-08,
+        "NonDemented": 0.9999986886978149,
+        "VeryMildDemented": 8.636835104880447e-07
+      },
+      "n_segments": 28,
+      "top_positive_superpixels": [
+        {
+          "segment_id": 21,
+          "weight": 0.017998028084103786
+        },
+        {
+          "segment_id": 20,
+          "weight": 0.017784939267874222
+        },
+        {
+          "segment_id": 10,
+          "weight": 0.012053602218309733
+        },
+        {
+          "segment_id": 17,
+          "weight": 0.011805532303333796
+        },
+        {
+          "segment_id": 14,
+          "weight": 0.009779366929038814
+        },
+        {
+          "segment_id": 11,
+          "weight": 0.006671889454679698
+        },
+        {
+          "segment_id": 13,
+          "weight": 0.0056981231487687415
+        },
+        {
+          "segment_id": 8,
+          "weight": 0.005444672707919137
+        },
+        {
+          "segment_id": 0,
+          "weight": 0.004440021707325213
+        },
+        {
+          "segment_id": 6,
+          "weight": 0.003500534420646349
+        }
+      ],
+      "top_negative_superpixels": [
+        {
+          "segment_id": 7,
+          "weight": -0.012065178699187667
+        },
+        {
+          "segment_id": 23,
+          "weight": -0.010020983738724964
+        },
+        {
+          "segment_id": 12,
+          "weight": -0.00899914151180878
+        },
+        {
+          "segment_id": 22,
+          "weight": -0.00882428002091924
+        },
+        {
+          "segment_id": 3,
+          "weight": -0.008803605201888378
+        },
+        {
+          "segment_id": 25,
+          "weight": -0.007593940982384338
+        },
+        {
+          "segment_id": 4,
+          "weight": -0.007204632120325546
+        },
+        {
+          "segment_id": 1,
+          "weight": -0.007158235697537902
+        },
+        {
+          "segment_id": 18,
+          "weight": -0.006219358048392518
+        },
+        {
+          "segment_id": 26,
+          "weight": -0.005541867044997466
+        }
+      ],
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/lime/lime_04_NonDemented__pred_NonDemented.png"
+    },
+    {
+      "sample_index": 5,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/NonDemented/nonDem1384.jpg",
+      "true_label": "NonDemented",
+      "true_idx": 2,
+      "predicted_label": "NonDemented",
+      "predicted_idx": 2,
+      "predicted_confidence": 0.9999994039535522,
+      "all_class_probs": {
+        "MildDemented": 2.585390461717907e-07,
+        "ModerateDemented": 9.641252241010534e-09,
+        "NonDemented": 0.9999994039535522,
+        "VeryMildDemented": 3.325990576286131e-07
+      },
+      "n_segments": 36,
+      "top_positive_superpixels": [
+        {
+          "segment_id": 27,
+          "weight": 0.001240455678729929
+        },
+        {
+          "segment_id": 20,
+          "weight": 0.0010723960727625004
+        },
+        {
+          "segment_id": 22,
+          "weight": 0.0009374842040181787
+        },
+        {
+          "segment_id": 9,
+          "weight": 0.0009025129433903785
+        },
+        {
+          "segment_id": 28,
+          "weight": 0.0008738142501110539
+        },
+        {
+          "segment_id": 8,
+          "weight": 0.0008721465792408469
+        },
+        {
+          "segment_id": 15,
+          "weight": 0.0008065009494547861
+        },
+        {
+          "segment_id": 11,
+          "weight": 0.0007877229587512256
+        },
+        {
+          "segment_id": 23,
+          "weight": 0.0007465894167229217
+        },
+        {
+          "segment_id": 14,
+          "weight": 0.0007436619179361099
+        }
+      ],
+      "top_negative_superpixels": [
+        {
+          "segment_id": 16,
+          "weight": -0.0008124985398897201
+        },
+        {
+          "segment_id": 1,
+          "weight": -0.0007029122898256947
+        },
+        {
+          "segment_id": 4,
+          "weight": -0.0006350432873351914
+        },
+        {
+          "segment_id": 30,
+          "weight": -0.0006322884014023807
+        },
+        {
+          "segment_id": 29,
+          "weight": -0.0005403574941728973
+        },
+        {
+          "segment_id": 5,
+          "weight": -0.0005166747134644006
+        },
+        {
+          "segment_id": 7,
+          "weight": -0.00049872210006504
+        },
+        {
+          "segment_id": 31,
+          "weight": -0.0004299200771146197
+        },
+        {
+          "segment_id": 6,
+          "weight": -0.0004258578018484347
+        },
+        {
+          "segment_id": 32,
+          "weight": -0.00034333146704320906
+        }
+      ],
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/lime/lime_05_NonDemented__pred_NonDemented.png"
+    },
+    {
+      "sample_index": 6,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/VeryMildDemented/52eb6617-0937-4b8a-b95d-6370d65317d9.jpg",
+      "true_label": "VeryMildDemented",
+      "true_idx": 3,
+      "predicted_label": "VeryMildDemented",
+      "predicted_idx": 3,
+      "predicted_confidence": 0.9998050332069397,
+      "all_class_probs": {
+        "MildDemented": 0.00018187088426202536,
+        "ModerateDemented": 2.156824393750867e-06,
+        "NonDemented": 1.0941681466647424e-05,
+        "VeryMildDemented": 0.9998050332069397
+      },
+      "n_segments": 28,
+      "top_positive_superpixels": [
+        {
+          "segment_id": 11,
+          "weight": 0.01809009502835286
+        },
+        {
+          "segment_id": 14,
+          "weight": 0.01697017522700292
+        },
+        {
+          "segment_id": 15,
+          "weight": 0.016614231607980343
+        },
+        {
+          "segment_id": 13,
+          "weight": 0.01617077768258596
+        },
+        {
+          "segment_id": 26,
+          "weight": 0.015495427715565752
+        },
+        {
+          "segment_id": 7,
+          "weight": 0.015409181685605088
+        },
+        {
+          "segment_id": 27,
+          "weight": 0.013616787632295731
+        },
+        {
+          "segment_id": 9,
+          "weight": 0.012843060820593
+        },
+        {
+          "segment_id": 6,
+          "weight": 0.01273571514060348
+        },
+        {
+          "segment_id": 20,
+          "weight": 0.011837506113624736
+        }
+      ],
+      "top_negative_superpixels": [
+        {
+          "segment_id": 4,
+          "weight": -0.004298215529433816
+        },
+        {
+          "segment_id": 22,
+          "weight": -0.002479422174470452
+        },
+        {
+          "segment_id": 25,
+          "weight": -0.00060691809220222
+        },
+        {
+          "segment_id": 21,
+          "weight": 0.0020079813349510207
+        },
+        {
+          "segment_id": 0,
+          "weight": 0.0033205367741529655
+        },
+        {
+          "segment_id": 12,
+          "weight": 0.00509434921344523
+        },
+        {
+          "segment_id": 5,
+          "weight": 0.005144159804132536
+        },
+        {
+          "segment_id": 19,
+          "weight": 0.00523397169116016
+        },
+        {
+          "segment_id": 24,
+          "weight": 0.009173982088356259
+        },
+        {
+          "segment_id": 1,
+          "weight": 0.00920055496880069
+        }
+      ],
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/lime/lime_06_VeryMildDemented__pred_VeryMildDemented.png"
+    },
+    {
+      "sample_index": 7,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/VeryMildDemented/4dd678b1-4c61-4e4a-b0c0-54eff87bfe54.jpg",
+      "true_label": "VeryMildDemented",
+      "true_idx": 3,
+      "predicted_label": "VeryMildDemented",
+      "predicted_idx": 3,
+      "predicted_confidence": 0.9999779462814331,
+      "all_class_probs": {
+        "MildDemented": 1.4068372365727555e-05,
+        "ModerateDemented": 5.160730438547034e-07,
+        "NonDemented": 7.5407988333608955e-06,
+        "VeryMildDemented": 0.9999779462814331
+      },
+      "n_segments": 27,
+      "top_positive_superpixels": [
+        {
+          "segment_id": 12,
+          "weight": 0.056830691533696055
+        },
+        {
+          "segment_id": 10,
+          "weight": 0.048432486484050075
+        },
+        {
+          "segment_id": 4,
+          "weight": 0.04477530394244573
+        },
+        {
+          "segment_id": 5,
+          "weight": 0.03774526715007467
+        },
+        {
+          "segment_id": 15,
+          "weight": 0.033618790108202665
+        },
+        {
+          "segment_id": 7,
+          "weight": 0.024045019600409244
+        },
+        {
+          "segment_id": 8,
+          "weight": 0.022234907118039268
+        },
+        {
+          "segment_id": 0,
+          "weight": 0.02098838429961902
+        },
+        {
+          "segment_id": 14,
+          "weight": 0.02047084824664423
+        },
+        {
+          "segment_id": 13,
+          "weight": 0.02020672068824627
+        }
+      ],
+      "top_negative_superpixels": [
+        {
+          "segment_id": 20,
+          "weight": -0.018649755686028082
+        },
+        {
+          "segment_id": 17,
+          "weight": -0.01782873622101733
+        },
+        {
+          "segment_id": 23,
+          "weight": -0.015048091026811367
+        },
+        {
+          "segment_id": 11,
+          "weight": -0.011365474147037048
+        },
+        {
+          "segment_id": 18,
+          "weight": -0.00858170428571893
+        },
+        {
+          "segment_id": 22,
+          "weight": -0.0025386134395969625
+        },
+        {
+          "segment_id": 9,
+          "weight": -0.00021884183376873168
+        },
+        {
+          "segment_id": 26,
+          "weight": -0.0001761210095940435
+        },
+        {
+          "segment_id": 24,
+          "weight": 0.002768434972803558
+        },
+        {
+          "segment_id": 25,
+          "weight": 0.008854579292750474
+        }
+      ],
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/lime/lime_07_VeryMildDemented__pred_VeryMildDemented.png"
+    }
+  ]
+}

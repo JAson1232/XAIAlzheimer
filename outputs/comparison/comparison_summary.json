@@ -1,0 +1,106 @@
+{
+  "class_names": [
+    "MildDemented",
+    "ModerateDemented",
+    "NonDemented",
+    "VeryMildDemented"
+  ],
+  "rows": [
+    {
+      "sample_index": 0,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/MildDemented/mildDem247.jpg",
+      "true_label": "MildDemented",
+      "predicted_label": "MildDemented",
+      "correct": true,
+      "pred_confidence": 0.999998927116394,
+      "pearson_lime_shap": 0.021812799116537003,
+      "spearman_lime_shap": 0.01903625134132102,
+      "iou_top10_lime_shap": 0.08547663346831565,
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/comparison/compare_00_MildDemented__pred_MildDemented.png"
+    },
+    {
+      "sample_index": 1,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/MildDemented/adec8f11-d49d-453e-a46a-3c87f9840028.jpg",
+      "true_label": "MildDemented",
+      "predicted_label": "MildDemented",
+      "correct": true,
+      "pred_confidence": 1.0,
+      "pearson_lime_shap": 0.035490537326087264,
+      "spearman_lime_shap": 0.025223250371093776,
+      "iou_top10_lime_shap": 0.16615872241862734,
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/comparison/compare_01_MildDemented__pred_MildDemented.png"
+    },
+    {
+      "sample_index": 2,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/ModerateDemented/d7b6fe64-f0d5-4765-b863-c5b4b2749b21.jpg",
+      "true_label": "ModerateDemented",
+      "predicted_label": "ModerateDemented",
+      "correct": true,
+      "pred_confidence": 0.9999998807907104,
+      "pearson_lime_shap": 0.014939968078568063,
+      "spearman_lime_shap": 0.017070726745683284,
+      "iou_top10_lime_shap": 0.06524650030432136,
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/comparison/compare_02_ModerateDemented__pred_ModerateDemented.png"
+    },
+    {
+      "sample_index": 3,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/ModerateDemented/aug_7787_9f17c017-c89c-4800-a124-14fac8d23cb0.jpg",
+      "true_label": "ModerateDemented",
+      "predicted_label": "ModerateDemented",
+      "correct": true,
+      "pred_confidence": 0.9999967813491821,
+      "pearson_lime_shap": 0.009391193758398277,
+      "spearman_lime_shap": 0.00976140377116034,
+      "iou_top10_lime_shap": 0.026821970506518487,
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/comparison/compare_03_ModerateDemented__pred_ModerateDemented.png"
+    },
+    {
+      "sample_index": 4,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/NonDemented/3bf27a5c-1cc6-4467-a7b7-a2c6963b5b0a.jpg",
+      "true_label": "NonDemented",
+      "predicted_label": "NonDemented",
+      "correct": true,
+      "pred_confidence": 0.9999986886978149,
+      "pearson_lime_shap": 0.03047312355123075,
+      "spearman_lime_shap": 0.017454091602610702,
+      "iou_top10_lime_shap": 0.07553386211104332,
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/comparison/compare_04_NonDemented__pred_NonDemented.png"
+    },
+    {
+      "sample_index": 5,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/NonDemented/nonDem1384.jpg",
+      "true_label": "NonDemented",
+      "predicted_label": "NonDemented",
+      "correct": true,
+      "pred_confidence": 0.9999994039535522,
+      "pearson_lime_shap": 0.018707005640177132,
+      "spearman_lime_shap": 0.014542253057559143,
+      "iou_top10_lime_shap": 0.07433050293925539,
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/comparison/compare_05_NonDemented__pred_NonDemented.png"
+    },
+    {
+      "sample_index": 6,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/VeryMildDemented/52eb6617-0937-4b8a-b95d-6370d65317d9.jpg",
+      "true_label": "VeryMildDemented",
+      "predicted_label": "VeryMildDemented",
+      "correct": true,
+      "pred_confidence": 0.9998050332069397,
+      "pearson_lime_shap": -0.0012726825026951908,
+      "spearman_lime_shap": -0.004518460035588913,
+      "iou_top10_lime_shap": 0.10051179982940006,
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/comparison/compare_06_VeryMildDemented__pred_VeryMildDemented.png"
+    },
+    {
+      "sample_index": 7,
+      "image_path": "/home/iason/UniStuff/AI in Health/Ass2/data/combined_images/VeryMildDemented/4dd678b1-4c61-4e4a-b0c0-54eff87bfe54.jpg",
+      "true_label": "VeryMildDemented",
+      "predicted_label": "VeryMildDemented",
+      "correct": true,
+      "pred_confidence": 0.9999779462814331,
+      "pearson_lime_shap": 0.01418224672663986,
+      "spearman_lime_shap": 0.015091119659128533,
+      "iou_top10_lime_shap": 0.11067470893533454,
+      "output_image": "/home/iason/UniStuff/AI in Health/Ass2/outputs/comparison/compare_07_VeryMildDemented__pred_VeryMildDemented.png"
+    }
+  ]
+}

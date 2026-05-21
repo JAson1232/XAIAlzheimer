@@ -1,0 +1,12 @@
+device: cuda  explainer: gradient
+will explain 8 samples
+background tensor: (16, 3, 224, 224)
+  [1/8] MildDemented -> MildDemented (1.000)  [OK]
+  [2/8] MildDemented -> MildDemented (1.000)  [OK]
+  [3/8] ModerateDemented -> ModerateDemented (1.000)  [OK]
+  [4/8] ModerateDemented -> ModerateDemented (1.000)  [OK]
+  [5/8] NonDemented -> NonDemented (1.000)  [OK]
+  [6/8] NonDemented -> NonDemented (1.000)  [OK]
+  [7/8] VeryMildDemented -> VeryMildDemented (1.000)  [OK]
+  [8/8] VeryMildDemented -> VeryMildDemented (1.000)  [OK]
+saved /home/iason/UniStuff/AI in Health/Ass2/outputs/shap/shap_summary.json
